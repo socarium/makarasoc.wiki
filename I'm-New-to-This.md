@@ -18,7 +18,7 @@
 
 ![](https://github.com/socarium/images/blob/main/images/process2.png)
 
-* Finished deploy.
+* Finished deployment.
 
 ![](https://github.com/socarium/images/blob/main/images/process3.png)
 
