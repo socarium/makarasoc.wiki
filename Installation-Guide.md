@@ -1,0 +1,38 @@
+* Before installing anything, ensure your system is up to date:. Follow these steps:
+
+* Open a terminal (Ctrl + Alt + T) and run:
+
+```bash
+sudo apt update && sudo apt -y upgrade
+```
+
+* Once everything is updated, restart your system:
+
+```bash
+sudo reboot
+```
+
+* After system restart, clone the repository to your server.
+
+```bash
+git clone https://github.com/socarium/makarasoc.git
+```
+
+* Check your clone.
+
+```bash
+cd makarasoc
+```
+
+* Give execute permission to all bash scripts in the folder.
+
+```bash
+chmod +x *.sh
+```
+
+* Execute the main script.
+
+```bash
+./main.sh
+```
+
