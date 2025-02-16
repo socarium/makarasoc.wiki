@@ -1,3 +1,5 @@
+The script only tested with **Ubuntu 22.04** and **24.04**.
+
 * Before installing anything, ensure your system is up to date:. Follow these steps:
 
 * Open a terminal (Ctrl + Alt + T) and run:
