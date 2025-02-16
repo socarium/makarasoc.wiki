@@ -40,3 +40,5 @@ chmod +x *.sh
 
 * At this stage you need to choose, either you already know what you are doing or new to this system.
 
+![](https://github.com/socarium/images/blob/main/images/menu1.png)
+
