@@ -18,6 +18,14 @@
 
 ![](https://github.com/socarium/images/blob/main/images/process2.png)
 
+* Finished deploy.
 
+![](https://github.com/socarium/images/blob/main/images/process3.png)
+
+* After finished deployed, the menu will be display for the next process.
+
+![](https://github.com/socarium/images/blob/main/images/menu3.png)
+
+* The next process is configuration. Please refer into **Configuration Guide**.
 
 
