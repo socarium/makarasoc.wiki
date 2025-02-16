@@ -18,7 +18,7 @@ sudo reboot
 git clone https://github.com/socarium/makarasoc.git
 ```
 
-* Check your clone.
+* Check your clone files, if possible compare it with the repository to make sure all the files copied.
 
 ```bash
 cd makarasoc
