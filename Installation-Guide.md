@@ -38,3 +38,5 @@ chmod +x *.sh
 ./main.sh
 ```
 
+* At this stage you need to choose, either you already know what you are doing or you new to this system.
+
