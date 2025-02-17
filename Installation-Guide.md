@@ -1,4 +1,4 @@
-## **1. MakaraSOC**
+## **1. MakaraSOC Preparation**
 
 ---
 Version: 1.0
