@@ -10,6 +10,6 @@
 
 ![](https://github.com/socarium/images/blob/main/images/menu6.png)
 
-* Once the installation finish.
+* Once the installation dependencies Successfully.
 
 ![](https://github.com/socarium/images/blob/main/images/pre-requisites.png)
