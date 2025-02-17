@@ -21,7 +21,60 @@ sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
 </integration>
 ```
 
-* Ensure the script copied between <ossec_config> and </ossec_config> tag
+* Ensure the script copied between `<ossec_config>` and `</ossec_config>` tag
 
-* Please refer to this example:
+* Collect API Key information from your DFIR IRIS. Access your IRIS page from your browser App (`https://<IP Address>:8443`).
+
+* Next to the top left beside of Administrator logo, there is a drop down arrow.
+
+![](https://github.com/socarium/images/blob/main/images/iris1.png)
+
+* Select **"My Settings"** to open Administrator profil page.
+
+![](https://github.com/socarium/images/blob/main/images/iris2.png)
+
+* Copy API Key DFIR-IRIS and add your DFIR-IRIS IP Address into the script.
+
+![](https://github.com/socarium/images/blob/main/images/iris3.png)
+
+* Please follow the example below:
+
+![](https://github.com/socarium/images/blob/main/images/iris4.png)
+
+* Press `CTRL+o` and `Enter` for save the editing file.
+
+* Press `CTRL+x` to quit from editor app.
+
+* Execute `main.sh` to finish the configuration.
+
+```bash
+./main.sh
+```
+
+* Select **I'm New to This**.
+
+![](https://github.com/socarium/images/blob/main/images/menu1.png) 
+
+* Select **Tools Configurations**.
+
+![](https://github.com/socarium/images/blob/main/images/menu4.png)
+
+* Select **Integration Wazuh - DFIR IRIS**.
+
+![](https://github.com/socarium/images/blob/main/images/iris5.png)
+
+* Once the process is finish.
+
+![](https://github.com/socarium/images/blob/main/images/iris6.png)
+
+* Verify Wazuh process to double check the integration is works.
+
+![](https://github.com/socarium/images/blob/main/images/iris7.png)
+
+
+
+
+
+
+
 
