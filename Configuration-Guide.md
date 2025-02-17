@@ -1,1 +1,1 @@
-Coming Soon
+This document provides step-by-step instructions for configuring the XYZ Application. Follow these steps to ensure a smooth setup and optimal performance.
