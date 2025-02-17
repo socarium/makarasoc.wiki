@@ -9,7 +9,7 @@ Release Date:###
 
 ### Minimum Requirements:
 
-**Operating System**: Linux Ubuntu 24.04+
+**Operating System**: Linux Ubuntu 22.04+
 
 **Processor**: 4Core
 
@@ -23,7 +23,7 @@ Release Date:###
 
 ### Recommended Requirements:
 
-**Operating System**: Linux Ubuntu 24.04+
+**Operating System**: Linux Ubuntu 24.04
 
 **Processor**: 8Core or higher
 
@@ -81,4 +81,7 @@ chmod +x *.sh
 * At this stage you need to choose, either you already know what you are doing or new to this system.
 
 ![](https://github.com/socarium/images/blob/main/images/menu1.png)
+
+- [I'm New to This](I'm-New-to-This)
+- [I Know What I'm Doing](I-Know-What-I'm-Doing)
 
