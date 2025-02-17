@@ -37,7 +37,7 @@ The script only tested with **Ubuntu 22.04** and **24.04**.
 
 ---
 
-## **2. Installation Steps**
+## **2. Operating System update Steps**
 
 
 * Before installing anything, ensure your system is up to date:. Follow these steps:
