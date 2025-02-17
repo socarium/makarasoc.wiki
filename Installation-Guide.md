@@ -1,4 +1,4 @@
-## 1. MakaraSOC
+## **1. MakaraSOC**
 
 ---
 Version: 1.0
@@ -37,7 +37,7 @@ The script only tested with **Ubuntu 22.04** and **24.04**.
 
 ---
 
-## 2. Installation Steps
+## **2. Installation Steps**
 
 
 * Before installing anything, ensure your system is up to date:. Follow these steps:
