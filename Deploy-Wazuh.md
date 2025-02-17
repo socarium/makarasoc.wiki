@@ -8,7 +8,7 @@
 
 * Select `Deploy Wazuh`.
 
-https://github.com/socarium/images/blob/main/images/wazuh1.png
+![](https://github.com/socarium/images/blob/main/images/wazuh1.png)
 
 * Once deploy wazuh successfully
 
