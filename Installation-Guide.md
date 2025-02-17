@@ -1,4 +1,44 @@
+## 1. MakaraSOC
+
+---
+Version: 1.0
+
+Release Date:### 
+
+---
+
+### Minimum Requirements:
+
+**Operating System**: Linux Ubuntu 24.04+
+
+**Processor**: 4Core
+
+**RAM**: 16GB
+
+**Storage**: 100GB of free disk space
+
+**Internet**: Required for Operating System updates
+
+---
+
+### Recommended Requirements:
+
+**Operating System**: Linux Ubuntu 24.04+
+
+**Processor**: 8Core or higher
+
+**RAM**: 32GB or more
+
+**Storage**: 1TB of free disk space
+
+**Internet**: Required for Operating System updates
+
 The script only tested with **Ubuntu 22.04** and **24.04**.
+
+---
+
+## 2. Installation Steps
+
 
 * Before installing anything, ensure your system is up to date:. Follow these steps:
 
