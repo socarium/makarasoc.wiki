@@ -55,6 +55,12 @@ misp_api_auth_key = "*Your API Key"
 
 * Press `Ctrl + x` to exit the text editor.
 
+* Edit `wazuh_manager.conf` with your editor app.
+
+```bash
+sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
+```
+
 * Add this script into `wazuh manager configuration`. 
 
 ```python
@@ -66,34 +72,34 @@ misp_api_auth_key = "*Your API Key"
  </integration>
 ```
 
-* Edit `wazuh_manager.conf` with text editor.
-
-```bash
-sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
-```
-
-* Here is the example:
+* Please follow this example:
 
 ![](https://github.com/wahyusutejo1986/soc/blob/master/images/wazuh-misp9-edit.png)
 
 * Press `Ctrl + o` and `Enter` to confirm it.
 
-* Press `Ctrl + x` to exit the text editor.
+* Press `Ctrl + x` to exit the editor app.
 
-* Last step you need to execute the `main.sh`.
+* Last steps you need to execute the `main.sh`.
 
 ```bash
 ./main.sh
 ```
 
-* Select `Socarium Configurations`.
+* Select `I'am New to This`.
 
-![](https://github.com/wahyusutejo1986/soc/blob/master/images/config1.png)
+https://github.com/socarium/images/blob/main/images/menu1.png
+
+* Select `Tools Configurations`.
+
+![](https://github.com/socarium/images/blob/main/images/menu4.png)
 
 * Select `Integration Wazuh - MISP`.
 
-![](https://github.com/wahyusutejo1986/soc/blob/master/images/wazuh-misp10.png)
+![](https://github.com/socarium/images/blob/main/images/misp1.png)
 
-* Wait until the process is finish
+* Once process is finish
 
-![](https://github.com/wahyusutejo1986/soc/blob/master/images/wazuh-misp11.png)
+![](https://github.com/socarium/images/blob/main/images/misp2.png)
+
+* Verify Wazuh services for check the configuration works properly.
