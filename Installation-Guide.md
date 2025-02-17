@@ -23,7 +23,7 @@ Release Date:###
 
 ### Recommended Requirements:
 
-**Operating System**: Linux Ubuntu 24.04
+**Operating System**: Linux Ubuntu 24.04+
 
 **Processor**: 8Core or higher
 
