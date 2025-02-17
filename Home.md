@@ -10,7 +10,7 @@ This wiki provides comprehensive documentation, guides, and references to help y
 ## Key Sections:
 - [Installation Guide](./Installation-Guide)
 - [Configuration Guide](./Configuration-Guide)
+- [Administration Guide)](./Administration-Guide)
 - [Proof of Concept (PoC)](./Proof-of-Concept)
-- [Advanced Features](./Advanced-Features)
 - [Troubleshooting](./Troubleshooting)
 - [Contributing](./Contributing)
