@@ -1,5 +1,7 @@
 ## **3. Automate Deploys**
 
+This manual will guide you through the installation process to ensure proper setup and optimal performance. Please read the instructions carefully before starting installation.
+
 ---
 
 * The menu will prompt and ask your experience about **OSS SOC Tools**.
