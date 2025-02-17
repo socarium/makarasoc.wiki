@@ -88,7 +88,7 @@ sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
 
 * Select `I'am New to This`.
 
-https://github.com/socarium/images/blob/main/images/menu1.png
+![](https://github.com/socarium/images/blob/main/images/menu1.png)
 
 * Select `Tools Configurations`.
 
