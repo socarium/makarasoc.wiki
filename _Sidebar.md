@@ -2,6 +2,7 @@
 - [Installation Guide](Installation-Guide)
     - [I'm New to This](I'm-New-to-This)
     - [I Know What I'm Doing](I-Know-What-I'm-Doing)
+         - [Install Prerequisites](Install-Prerequisites)
 - [Configuration Guide](Configuration-Guide)
     - [Wazuh-DFIR IRIS Integration](Wazuh‐DFIR-IRIS-Integration)
     - [Wazuh-MISP Integration](Wazuh‐MISP-Integration)
