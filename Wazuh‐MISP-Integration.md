@@ -103,3 +103,5 @@ https://github.com/socarium/images/blob/main/images/menu1.png
 ![](https://github.com/socarium/images/blob/main/images/misp2.png)
 
 * Verify Wazuh services for check the configuration works properly.
+
+![](https://github.com/socarium/images/blob/main/images/misp3.png)
