@@ -5,3 +5,11 @@ This manual will guide you through the installation process to ensure proper set
 ---
 
 ### Key Sections: 
+
+- [Install Prerequisites](Install-Prerequisites)
+- [Deploy Wazuh](Deploy-Wazuh)
+- [Deploy DFIR-IRIS](Deploy-DFIR-IRIS)
+- [Deploy Shuffle](Deploy-Shuffle)
+- [Deploy MISP](Deploy-misp)
+- [Deploy Velociraptor](Deploy-Velociraptor)
+- [Deploy OpenCTI](Deploy-opencti)
