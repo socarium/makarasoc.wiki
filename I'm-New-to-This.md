@@ -1,4 +1,4 @@
-* The menu will prompt about your experience.
+* The menu will prompt and ask your experience about **OSS SOC Tools**.
 
 ![](https://github.com/socarium/images/blob/main/images/menu1.png)
 
@@ -14,7 +14,7 @@
 
 * After install dependencies finished, the script will continue to install MakaraSOC tools.
 
-* MakaraSOC deploy process.
+* **MakaraSOC** deploy process.
 
 ![](https://github.com/socarium/images/blob/main/images/process2.png)
 
