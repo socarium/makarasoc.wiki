@@ -67,7 +67,7 @@ sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
 
 ![](https://github.com/socarium/images/blob/main/images/iris6.png)
 
-* Verify Wazuh process to double check the integration is works.
+* Verify Wazuh services to check the integration is works.
 
 ![](https://github.com/socarium/images/blob/main/images/iris7.png)
 
