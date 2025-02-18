@@ -10,6 +10,6 @@
 
 ![](https://github.com/socarium/images/blob/main/images/Dshuffle1.png)
 
-* Shuffle deploy successfully
+* Shuffle deployed successfully
 
 ![](https://github.com/socarium/images/blob/main/images/Dshuffle2.png)
