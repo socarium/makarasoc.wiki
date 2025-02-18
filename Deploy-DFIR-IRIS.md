@@ -10,6 +10,6 @@
 
 ![](https://github.com/socarium/images/blob/main/images/diris1.png)
 
-* Once Deploy DFIR-IRIS Successfully.
+* DFIR-IRIS deploy successfully.
 
 ![](https://github.com/socarium/images/blob/main/images/diris2.png)
