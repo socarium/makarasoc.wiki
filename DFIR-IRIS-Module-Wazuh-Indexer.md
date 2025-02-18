@@ -8,15 +8,15 @@ Use the `Wazuh-Indexer` module to quickly search your logs with Wazuh-Indexer mo
 
 ![](https://github.com/socarium/images/blob/main/images/indexer1.png)
 
-* Once deployment finish, Access DFIR-IRIS from your browser App.
+* Once deployment finish, Access DFIR-IRIS from your Browser App.
 
 ![](https://github.com/socarium/images/blob/main/images/indexer2.png)
 
-* `Note:` ignore error messange.
+**Note: ignore error messages**.
 
 ![](https://github.com/socarium/images/blob/main/images/indexer2_edit.png)
 
-* Open the DFIR-IRIS via browser app.
+* Open the DFIR-IRIS via Browser App.
 
 * Navigate to `Advanced -> Modules`.
 
