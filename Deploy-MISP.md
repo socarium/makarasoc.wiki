@@ -1,4 +1,4 @@
-### 3. Deploy MISP Threats Sharing
+### 4. Deploy MISP Threats Sharing
 
 * Please select `I Know What I'm Doing`.
 
