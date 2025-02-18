@@ -10,6 +10,6 @@
 
 ![](https://github.com/socarium/images/blob/main/images/wazuh1.png)
 
-* Wazuh deploy successfully
+* Wazuh deployed successfully
 
 ![](https://github.com/socarium/images/blob/main/images/wazuh2.png) 
