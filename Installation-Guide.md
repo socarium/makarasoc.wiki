@@ -37,12 +37,12 @@ The script only tested with **Ubuntu 22.04** and **24.04**.
 
 ---
 
-## **2. Operating System update Steps**
+## **2. Operating System Update Steps**
 
 
 * Before installing anything, ensure your system is up to date:. Follow these steps:
 
-* Open a terminal (Ctrl + Alt + T) and run:
+* Open a terminal `(Ctrl + Alt + T)` and run:
 
 ```bash
 sudo apt update && sudo apt -y upgrade
