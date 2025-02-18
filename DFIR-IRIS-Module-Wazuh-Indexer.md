@@ -26,3 +26,27 @@ Use the `Wazuh-Indexer` module to quickly search your logs with Wazuh-Indexer mo
 
 ![](https://github.com/socarium/images/blob/main/images/indexer4.png)
 
+* Input the Module name: `iris_wazuhindexer_module`
+
+![](https://github.com/socarium/images/blob/main/images/indexer5.png)
+
+* Select `Validate module`.
+
+![](https://github.com/socarium/images/blob/main/images/indexer6.png)
+
+* Configure the module with `Wazuh index` environment.
+
+![](https://github.com/socarium/images/blob/main/images/indexer8.png)
+
+* You can check the credential from Wazuh docker file.
+
+```bash
+nano wazuh-docker/single-node/docker-compose.yml
+```
+![](https://github.com/socarium/images/blob/main/images/indexer7.png)
+
+* Select `enable module`.
+
+![](https://github.com/socarium/images/blob/main/images/indexer9.png)
+
+
