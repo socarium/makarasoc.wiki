@@ -98,7 +98,7 @@ sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
 
 ![](https://github.com/socarium/images/blob/main/images/misp1.png)
 
-* Once process is finish
+* Once process is finish, verify wazuh services.
 
 ![](https://github.com/socarium/images/blob/main/images/misp2.png)
 
