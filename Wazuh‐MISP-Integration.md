@@ -104,4 +104,8 @@ sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
 
 * Verify Wazuh services for check the configuration works properly.
 
+```bash
+sudo docker-compose -f wazuh-docker/single-node/docker-compose.yml ps -a
+```
+
 ![](https://github.com/socarium/images/blob/main/images/misp3.png)
