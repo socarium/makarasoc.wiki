@@ -63,11 +63,15 @@ sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
 
 ![](https://github.com/socarium/images/blob/main/images/iris5.png)
 
-* Once the process is finish.
+* Once the process is finish. Verify Wazuh services.
 
 ![](https://github.com/socarium/images/blob/main/images/iris6.png)
 
 * Verify Wazuh services to check the integration is works.
+
+```bash
+sudo docker-compose -f wazuh-docker/single-node/docker-compose.yml ps -a
+```
 
 ![](https://github.com/socarium/images/blob/main/images/iris7.png)
 
