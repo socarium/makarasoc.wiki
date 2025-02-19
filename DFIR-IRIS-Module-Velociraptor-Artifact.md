@@ -1,4 +1,6 @@
-Remove quarantine a Windows or Linux Endpoint using Velociraptor.
+## Velociraptor Artifact Module
+
+Collect Artifact a Windows or Linux Endpoint using Velociraptor.
 
 The module is built for the below Asset types:
 * Windows
@@ -6,13 +8,13 @@ The module is built for the below Asset types:
 
 ---
 
-* Select `DFIR IRIS Module Velociraptor Remove Quarantine`.
+* Select `DFIR IRIS Module Velociraptor Artifact`.
 
-![](https://github.com/socarium/images/blob/main/images/Rqua1.png)
+![](https://github.com/socarium/images/blob/main/images/arti1.png)
 
 * Once deployment finish, Access DFIR-IRIS from your Browser App.
 
-![](https://github.com/socarium/images/blob/main/images/Rqua2.png)
+![](https://github.com/socarium/images/blob/main/images/arti2.png)
 
 * Open the DFIR-IRIS via Browser App.
 
@@ -24,10 +26,10 @@ The module is built for the below Asset types:
 
 ![](https://github.com/socarium/images/blob/main/images/indexer4.png)
 
-* Input the Module name: `iris_veloquarantineremove_module`
+* Input the Module name: `iris_velociraptorartifact_module`
 
-![](https://github.com/socarium/images/blob/main/images/Rqua3.png)
+![](https://github.com/socarium/images/blob/main/images/arti3.png)
 
 * Select `Validate module`. The module will be automatically registered and activated.
 
-![](https://github.com/socarium/images/blob/main/images/Rqua4.png)
+![](https://github.com/socarium/images/blob/main/images/arti4.png)
