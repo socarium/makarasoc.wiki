@@ -6,7 +6,7 @@ URL: `https://<your-ip-address>`
 
 Username: `admin`
 
-Password: SecretPassword
+Password: `SecretPassword`
 
 ---
 
