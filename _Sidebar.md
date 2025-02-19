@@ -18,7 +18,7 @@
    - [DFIR-IRIS Module Velociraptor Artifact](DFIR-IRIS-Module-Velociraptor-Artifact)
 - [Administration Guide](Administration-Guide)
    - [Wazuh Preparation](Wazuh-Preparation)
-   - [DFIR-IRIS Preparation](Dfir-Iris-Preparation)
+   - [DFIR-IRIS Preparation](DFIR-IRIS-Preparation)
    - [MISP Preparation](misp-Preparation)
    - [Shuffle Preparation](shuffle-Preparation)
    - [Velociraptor Preparation](Velociraptor-Preparation)
