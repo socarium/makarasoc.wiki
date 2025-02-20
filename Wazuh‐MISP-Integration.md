@@ -86,11 +86,15 @@ sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
 ./main.sh
 ```
 
-* Select `I'am New to This`.
+* Select `I'am New to This` or `I Know What I'm Doing`.
+
+The example picture using `I'm New to This`.
 
 ![](https://github.com/socarium/images/blob/main/images/menu1.png)
 
 * Select `Tools Configurations`.
+
+The example picture using `I'm New to This`.
 
 ![](https://github.com/socarium/images/blob/main/images/menu4.png)
 
