@@ -2,7 +2,7 @@ This guide provides step-by-step instructions to integrate **Wazuh**, an open-so
 
 ---
 
-* Open WAZUH DFIR-IRIS integration script.
+* Open integration script.
 
 ```bash
 nano modules/wazuh/custom-iris.py
