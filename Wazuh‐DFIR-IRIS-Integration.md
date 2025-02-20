@@ -70,9 +70,9 @@ sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
 
 ![](https://github.com/socarium/images/blob/main/images/iris4.png)
 
-* Press `CTRL+o` and `Enter` for save the editing file.
+* Press `ctrl+o` and `Enter` for save the editing file.
 
-* Press `CTRL+x` to quit from editor app.
+* Press `ctrl+x` to quit from editor app.
 
 * Execute `main.sh` to finish the configuration.
 
