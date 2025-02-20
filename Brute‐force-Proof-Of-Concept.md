@@ -1,1 +1,45 @@
-Detecting Brute-force
+## Detecting Brute-force
+
+Brute-force is a common attack vector that attackers use to gain unauthorized access to endpoints and services. Services like SSH on Linux endpoints is usually prone to brute-force attacks. Wazuh identifies brute-force attacks by correlating multiple authentication failure events.
+
+---
+
+### Infrastructure Required
+
+| **Endpoint**            | **Description**                                               |
+|---------------------------|-------------------------------------------------------------|
+| **Ubuntu 24.04**   | Attacker endpoint that performs brute-force attacks.         |
+| **Ubuntu 24.04**   | Victim brute-force attack endpoint, it’s required to have an SSH server installed and enabled on this endpoint.|
+
+Perform the following steps to configure the Ubuntu endpoint. This allows performing authentication failure attempts on the monitored victim endpoint.
+
+* On the attacker endpoint, install Hydra and use it to execute the brute-force attack:
+
+```bash
+sudo apt update
+```
+
+```bash
+sudo apt install hydra -y
+```
+
+* Clone repository SecLists belong to Daniel Miessler, the process of downloading depend on internet connection.
+
+```bash
+git clone https://github.com/danielmiessler/SecLists.git
+```
+
+### Attack Simulation
+
+Run Hydra from the attacker endpoint to execute brute-force attacks against the victim endpoint. To do this, replace <victim_ip> with the IP address of the victim endpoint and run the command below:
+
+```bash
+sudo hydra -l <username> -P <pass-list.txt> <victim_ip> ssh
+```
+
+### The Alerts
+
+You can visualize the alerts data in the Wazuh dashboard. To do this, go to the Threat Hunting module and event.
+
+
+
