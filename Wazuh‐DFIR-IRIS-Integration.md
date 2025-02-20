@@ -88,6 +88,8 @@ The example picture using `I'm New to This`.
 
 * Select `Tools Configurations`.
 
+The example picture using `I'm New to This`.
+
 ![](https://github.com/socarium/images/blob/main/images/menu4.png)
 
 * Select `Integration Wazuh - DFIR IRIS`.
