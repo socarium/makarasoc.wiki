@@ -2,13 +2,17 @@
 
 Brute-force is a common attack vector that attackers use to gain unauthorized access to endpoints and services. Services like SSH on Linux endpoints is usually prone to brute-force attacks. Wazuh identifies brute-force attacks by correlating multiple authentication failure events.
 
+
+
+![](https://github.com/socarium/images/blob/main/images/brute-force-simulation.png)
+
 ---
 
 ### Infrastructure Required
 
 | **Endpoint**            | **Description**                                               |
 |---------------------------|-------------------------------------------------------------|
-| **Ubuntu 24.04**   | Attacker endpoint that performs brute-force attacks.         |
+| **Ubuntu / Kali Linux**   | Attacker endpoint that performs brute-force attacks.         |
 | **Ubuntu 24.04**   | Victim brute-force attack endpoint, it’s required to have an SSH server installed and enabled on this endpoint.|
 
 Perform the following steps to configure the Ubuntu endpoint. This allows performing authentication failure attempts on the monitored victim endpoint.
