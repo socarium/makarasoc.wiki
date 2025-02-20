@@ -24,4 +24,4 @@
    - [Velociraptor Preparation](Velociraptor-Preparation)
    - [OpenCTI Preparation](opencti-Preparation)
 - [Proof of Concept](Proof-of-Concept)
-   - [Bruteforce Proof Of Concept](BruteForce-Proof-Of-Concept)
+   - [Bruteforce Proof Of Concept](Brute‐force-Proof-Of-Concept)
