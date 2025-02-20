@@ -2,6 +2,35 @@ This guide provides step-by-step instructions to integrate **Wazuh**, an open-so
 
 ---
 
+* Open WAZUH DFIR-IRIS integration script.
+
+```bash
+nano modules/wazuh/custom-iris.py
+```
+
+* Modify the script on `"alert_source_link":` with your DFIR-IRIS IP Address.
+
+```python
+payload = json.dumps({
+        "alert_title": alert_json.get("rule", {}).get("description", "No Description"),
+        "alert_description": alert_details,
+        "alert_source": "Wazuh",
+        "alert_source_ref": alert_json.get("id", "Unknown ID"),
+        "alert_source_link": "https://<IP ADDRESS>/app/wz-home",  # Replace with actual Wazuh dashboard IP address
+        "alert_severity_id": severity,
+        "alert_status_id": 2,  # 'New' status
+        "alert_source_event_time": alert_json.get("timestamp", "Unknown Timestamp"),
+        "alert_note": "",
+        "alert_tags": f"wazuh,{alert_json.get('agent', {}).get('name', 'N/A')}",
+        "alert_customer_id": 1,  # '1' for default 'IrisInitialClient'
+        "alert_source_content": alert_json  # raw log
+    })
+```
+
+* Once finish, press `ctrl+o` to save it and `Enter` to confirmed.
+
+* Press `ctrl+x` to quit from editor app.
+
 * Open the Wazuh configuration file:
 
 ```bash
@@ -13,9 +42,9 @@ sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
 ```python
 <!-- IRIS integration -->
 <integration>
-  <name>integration-iris.py</name>
+  <name>custom-iris.py</name>
   <hook_url>https://<IRIS_IP_ADDRESS>/alerts/add</hook_url>
-  <level>7</level>
+  <level>5</level>
   <api_key><IRIS_API_KEY></api_key> <!-- Replace with your IRIS API key -->
   <alert_format>json</alert_format>
 </integration>
