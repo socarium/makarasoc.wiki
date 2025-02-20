@@ -30,10 +30,10 @@ This guide provides step-by-step instructions to integrate **Wazuh**, an open-so
 
 We will back into terminal to add and edit configuration that needed for integration.
 
-* Edit the integration script with your text editor. 
+* Edit the integration script with your editor app. 
 
 ```bash
-nano modules/wazuh/integration-misp.py
+nano modules/wazuh/custom-misp.py
 ```
 
 * Find this configuration in that script:
@@ -51,9 +51,9 @@ misp_api_auth_key = "*Your API Key"
 
 ![](https://github.com/wahyusutejo1986/soc/blob/master/images/wazuh-misp2-edit.png)
 
-* Press `Ctrl + o` and `Enter` in your keyboard for confirm it.
+* Press `ctrl + o` and `Enter` in your keyboard for confirm it.
 
-* Press `Ctrl + x` to exit the text editor.
+* Press `ctrl + x` to exit the text editor.
 
 * Edit `wazuh_manager.conf` with your editor app.
 
@@ -66,7 +66,7 @@ sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
 ```python
  <!-- MISP integration -->
  <integration>
-    <name>integration-misp.py</name>
+    <name>custom-misp.py</name>
     <group>sysmon_event1,sysmon_event3,sysmon_event6,sysmon_event7,sysmon_event_15,sysmon_event_22,syscheck</group>
     <alert_format>json</alert_format>
  </integration>
@@ -76,9 +76,9 @@ sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
 
 ![](https://github.com/wahyusutejo1986/soc/blob/master/images/wazuh-misp9-edit.png)
 
-* Press `Ctrl + o` and `Enter` to confirm it.
+* Press `ctrl + o` and `Enter` to confirm it.
 
-* Press `Ctrl + x` to exit the editor app.
+* Press `ctrl + x` to exit the editor app.
 
 * Last steps you need to execute the `main.sh`.
 
