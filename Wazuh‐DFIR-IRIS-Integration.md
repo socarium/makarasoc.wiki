@@ -87,9 +87,9 @@ If you don't know how to collect API Key information from your DFIR IRIS. Please
 
 ![](https://github.com/socarium/images/blob/main/images/iris3.png)
 
-* Please follow the example below:
+Please follow the example below:
 
-![](https://github.com/socarium/images/blob/main/images/iris4.png)
+![](https://github.com/socarium/images/blob/main/images/waz-iris.png)
 
 * Press `ctrl + o` and `Enter` for save the editing file.
 
