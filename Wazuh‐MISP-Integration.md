@@ -2,35 +2,35 @@ This guide provides step-by-step instructions to integrate **Wazuh**, an open-so
 
 ---
 
-* Open MISP in the browser app `https://<IP Address>:10443` to get the API key.
+1. Open MISP in the browser app `https://<IP Address>:10443` to get the API key.
 
-* Go to the `Administration` >> `List Auth Keys`.
+2. Go to the `Administration` >> `List Auth Keys`.
 
 ![](https://github.com/wahyusutejo1986/soc/blob/master/images/wazuh-misp3-edit.png)
 
-* Select `Add authentication key` to generate new API key.
+3. Select `Add authentication key` to generate new API key.
 
 ![](https://github.com/wahyusutejo1986/soc/blob/master/images/wazuh-misp4-edit.png)
 
-* Fill in the page with your information and `submit` the information.
+4. Fill in the page with your information and `submit` the information.
 
 ![](https://github.com/wahyusutejo1986/soc/blob/master/images/wazuh-misp5.png)
 
-* Here is the example: 
+Here is the example: 
 
 ![](https://github.com/wahyusutejo1986/soc/blob/master/images/wazuh-misp6.png)
 
-* Copy the API key into your note apps or something else, and select `I have noted down my key, take me back now`.
+5. Copy the API key into your note apps or something else, and select `I have noted down my key, take me back now`.
 
 ![](https://github.com/wahyusutejo1986/soc/blob/master/images/wazuh-misp7-edit.png)
 
-* The notification has shown that `AuthKey Added`
+6. The notification has shown that `AuthKey Added`
 
 ![](https://github.com/wahyusutejo1986/soc/blob/master/images/wazuh-misp8.png)
 
-We will back into terminal to add and edit configuration that needed for integration.
+We will back into terminal to add and edit configuration that needed for integration script.
 
-* Edit the integration script with your editor app. 
+7. Edit the integration script with your editor app. 
 
 ```bash
 nano modules/wazuh/custom-misp.py
@@ -43,11 +43,11 @@ misp_base_url = "https://**your misp instance and port**/attributes/restSearch/"
 misp_api_auth_key = "*Your API Key"
 ```
 
-* Replace `your misp instance and port` and `Your API Key` with your real MISP ip:port and MISP API key.
+8. Replace `your misp instance and port` and `Your API Key` with your real MISP `ip:port` and `MISP API Key`.
 
 ![](https://github.com/wahyusutejo1986/soc/blob/master/images/wazuh-misp1.png)
 
-* Here is the example:
+Here is the example:
 
 ![](https://github.com/wahyusutejo1986/soc/blob/master/images/wazuh-misp2-edit.png)
 
@@ -55,13 +55,13 @@ misp_api_auth_key = "*Your API Key"
 
 * Press `ctrl + x` to exit the text editor.
 
-* Edit `wazuh_manager.conf` with your editor app.
+9. Edit `wazuh_manager.conf` with your editor app.
 
 ```bash
 sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
 ```
 
-* Add this script into `wazuh manager configuration`. 
+10. Copy this script into `wazuh_manager.conf`. 
 
 ```python
  <!-- MISP integration -->
@@ -72,41 +72,41 @@ sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
  </integration>
 ```
 
-* Please follow this example:
+Please follow this example:
 
-![](https://github.com/wahyusutejo1986/soc/blob/master/images/wazuh-misp9-edit.png)
+![](https://github.com/socarium/images/blob/main/images/waz-misp.png)
 
 * Press `ctrl + o` and `Enter` to confirm it.
 
 * Press `ctrl + x` to exit the editor app.
 
-* Last steps you need to execute the `main.sh`.
+11. Last steps you need to execute the `main.sh`.
 
 ```bash
 ./main.sh
 ```
 
-* Select `I'am New to This` or `I Know What I'm Doing`.
+12. Select `I'am New to This` or `I Know What I'm Doing`.
 
 The example picture using `I'm New to This`.
 
 ![](https://github.com/socarium/images/blob/main/images/menu1.png)
 
-* Select `Tools Configurations`.
+13. Select `Tools Configurations`.
 
 The example picture using `I'm New to This`.
 
 ![](https://github.com/socarium/images/blob/main/images/menu4.png)
 
-* Select `Integration Wazuh - MISP`.
+14. Select `Integration Wazuh - MISP`.
 
-![](https://github.com/socarium/images/blob/main/images/misp1.png)
+![](https://github.com/socarium/images/blob/main/images/waz-misp2.png)
 
-* Once process is finish, verify wazuh services.
+15. Once process is finish, verify wazuh services.
 
 ![](https://github.com/socarium/images/blob/main/images/misp2.png)
 
-* Verify Wazuh services for check the configuration works properly.
+16. Verify Wazuh services for check the configuration works properly.
 
 ```bash
 sudo docker-compose -f wazuh-docker/single-node/docker-compose.yml ps -a
