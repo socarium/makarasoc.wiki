@@ -8,7 +8,7 @@ This guide provides step-by-step instructions to integrate **Wazuh**, an open-so
 nano modules/wazuh/custom-iris.py
 ```
 
-* Modify the script on `"alert_source_link":` with your DFIR-IRIS IP Address.
+* Modify the script on `"alert_source_link":` with your Wazuh IP Address.
 
 ```python
 payload = json.dumps({
