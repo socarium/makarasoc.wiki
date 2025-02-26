@@ -4,21 +4,21 @@ This manual will guide you through the installation process to ensure proper set
 
 ---
 
-* The menu will prompt and ask your experience about **OSS SOC Tools**.
+1. The menu will prompt and ask your experience about **MakaraSOC**.
 
 ![](https://github.com/socarium/images/blob/main/images/menu1.png)
 
-* Select **I'm New to This**. You will prompt to the next page of menu.
+2. Select **I'm New to This**. You will prompt to the next page of the menu.
 
 ![](https://github.com/socarium/images/blob/main/images/menu2.png)
 
-* Select **Deploy All Core Services**. This options will be install all dependencies for install MakaraSOC system and the tools.
+3. Select **Deploy All Core Services**. This options will be install all dependencies for install **MakaraSOC** system and the tools.
 
 * Dependencies installation process.
 
 ![](https://github.com/socarium/images/blob/main/images/process1.png)
 
-* After install dependencies finished, the script will continue to install **MakaraSOC tools**.
+4. Once dependencies has installed, the script will continue to install the tools.
 
 * **MakaraSOC** deploy process.
 
@@ -28,7 +28,7 @@ This manual will guide you through the installation process to ensure proper set
 
 ![](https://github.com/socarium/images/blob/main/images/process3.png)
 
-* After finished deploy **MakaraSOC**, the menu page will prompt again to continue the process.
+5. Once **MakaraSOC** deployed, the menu page will prompt again to continue the process.
 
 ![](https://github.com/socarium/images/blob/main/images/menu3.png)
 
