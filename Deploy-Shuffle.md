@@ -1,4 +1,4 @@
-### 3. Deploy Shuffle
+### Deploy Shuffle
 
 1. Please select `I Know What I'm Doing`.
 
