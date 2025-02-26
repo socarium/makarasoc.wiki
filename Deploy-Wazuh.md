@@ -1,15 +1,15 @@
-### 1. Deploy Wazuh
+### Deploy Wazuh
 
-* Please select `I Know What I'm Doing`.
+1. Please select `I Know What I'm Doing`.
 
 ![](https://github.com/socarium/images/blob/main/images/menu5.png)
 
-* The selection menu will be prompt.
+2. The selection menu will be prompt.
 
-* Select `Deploy Wazuh`.
+3. Select `Deploy Wazuh`.
 
 ![](https://github.com/socarium/images/blob/main/images/wazuh1.png)
 
-* Wazuh deployed successfully
+4. Wazuh deployed successfully
 
 ![](https://github.com/socarium/images/blob/main/images/wazuh2.png) 
