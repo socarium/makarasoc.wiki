@@ -66,19 +66,19 @@ git clone https://github.com/socarium/makarasoc.git
 cd makarasoc
 ```
 
-* Give execute permission to all bash scripts in the **MakaraSOC** folder.
+6. Give execute permission to all bash scripts in the **MakaraSOC** folder.
 
 ```bash
 chmod +x *.sh
 ```
 
-* Execute the `main.sh` script.
+7. Execute the `main.sh` script.
 
 ```bash
 ./main.sh
 ```
 
-* At this stage you need to choose, either you already know what you are doing or new to this system.
+8. At this stage you need to choose, either you already know what you are doing or new to this system.
 
 ![](https://github.com/socarium/images/blob/main/images/menu1.png)
 
