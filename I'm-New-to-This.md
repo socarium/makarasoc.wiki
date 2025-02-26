@@ -32,6 +32,6 @@ This manual will guide you through the installation process to ensure proper set
 
 ![](https://github.com/socarium/images/blob/main/images/menu3.png)
 
-* The next process is configuration. Please refer into **Configuration Guide**.
+* The next process is configuration. Please refer into [**Configuration Guide**](Configuration-Guide).
 
 
