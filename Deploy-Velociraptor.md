@@ -1,15 +1,15 @@
-### 5. Deploy Velociraptor
+### Deploy Velociraptor
 
-* Please select `I Know What I'm Doing`.
+1. Please select `I Know What I'm Doing`.
 
 ![](https://github.com/socarium/images/blob/main/images/menu5.png)
 
-* The selection menu will be prompt.
+2. The selection menu will be prompt.
 
-* Select `Deploy Velociraptor`
+3. Select `Deploy Velociraptor`
 
 ![](https://github.com/socarium/images/blob/main/images/velo1.png)
 
-* Velociraptor deployed successfully
+4. Velociraptor deployed successfully
 
 ![](https://github.com/socarium/images/blob/main/images/velo2.png)
