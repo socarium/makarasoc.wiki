@@ -34,7 +34,7 @@ The module is built for the below Asset types:
 
 ![](https://github.com/socarium/images/blob/main/images/Qua4.png)
 
-8. The module will be automatically registered and activate.
+8. The module will be automatically registered and activated.
 
 ![](https://github.com/socarium/images/blob/main/images/Qua5.png)
 
