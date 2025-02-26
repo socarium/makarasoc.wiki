@@ -4,11 +4,11 @@ Use the `Wazuh-Indexer` module to quickly search your logs with Wazuh-Indexer mo
 
 ---
 
-* Select `DFIR IRIS Module Wazuh Indexer`.
+1. Select `DFIR IRIS Module Wazuh Indexer`.
 
 ![](https://github.com/socarium/images/blob/main/images/indexer1.png)
 
-* Once deployment finish, Access DFIR-IRIS from your Browser App.
+2. Once deployment finish, Access DFIR-IRIS from your Browser App.
 
 ![](https://github.com/socarium/images/blob/main/images/indexer2.png)
 
@@ -16,36 +16,36 @@ Use the `Wazuh-Indexer` module to quickly search your logs with Wazuh-Indexer mo
 
 ![](https://github.com/socarium/images/blob/main/images/indexer2_edit.png)
 
-* Open the DFIR-IRIS via Browser App.
+3. Open the DFIR-IRIS via Browser App.
 
-* Navigate to `Advanced -> Modules`.
+4. Navigate to `Advanced -> Modules`.
 
 ![](https://github.com/socarium/images/blob/main/images/indexer3.png)
 
-* Add a new module.
+5. Add a new module.
 
 ![](https://github.com/socarium/images/blob/main/images/indexer4.png)
 
-* Input the Module name: `iris_wazuhindexer_module`
+6. Input the Module name: `iris_wazuhindexer_module`
 
 ![](https://github.com/socarium/images/blob/main/images/indexer5.png)
 
-* Select `Validate module`.
+7. Select `Validate module`.
 
 ![](https://github.com/socarium/images/blob/main/images/indexer6.png)
 
-* Configure the module with `Wazuh index` environment.
+8. Configure the module with `Wazuh index` environment.
 
 ![](https://github.com/socarium/images/blob/main/images/indexer8.png)
 
-* You can check the credential from Wazuh docker file.
+9. You can check the credential from Wazuh docker file.
 
 ```bash
 nano wazuh-docker/single-node/docker-compose.yml
 ```
 ![](https://github.com/socarium/images/blob/main/images/indexer7.png)
 
-* Select `enable module`.
+10. Select `enable module`.
 
 ![](https://github.com/socarium/images/blob/main/images/indexer9.png)
 
