@@ -40,39 +40,39 @@ The script only tested with **Ubuntu 22.04** and **24.04**.
 ## **2. Operating System Update Steps**
 
 
-* Before installing anything, ensure your system is up to date:. Follow these steps:
+1. Before installing anything, ensure your system is up to date. Follow these steps:
 
-* Open a terminal `(Ctrl + Alt + T)` and run:
+2. Open a terminal `(Ctrl + Alt + T)` and run:
 
 ```bash
 sudo apt update && sudo apt -y upgrade
 ```
 
-* Once everything is updated, restart your system:
+3. Once everything is updated, restart your system:
 
 ```bash
 sudo reboot
 ```
 
-* After system restart, clone the repository to your server.
+4. After system restart, clone the **MakaraSOC** repository to your server.
 
 ```bash
 git clone https://github.com/socarium/makarasoc.git
 ```
 
-* Check your clone files, if possible compare it with the repository to make sure all the files copied.
+5. Access **MakaraSOC** folder.
 
 ```bash
 cd makarasoc
 ```
 
-* Give execute permission to all bash scripts in the folder.
+* Give execute permission to all bash scripts in the **MakaraSOC** folder.
 
 ```bash
 chmod +x *.sh
 ```
 
-* Execute the main script.
+* Execute the `main.sh` script.
 
 ```bash
 ./main.sh
