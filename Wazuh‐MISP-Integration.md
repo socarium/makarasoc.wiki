@@ -104,8 +104,6 @@ The example picture using `I'm New to This`.
 
 15. Once process is finish, verify wazuh services.
 
-![](https://github.com/socarium/images/blob/main/images/misp2.png)
-
 16. Verify Wazuh services for check the configuration works properly.
 
 ```bash
