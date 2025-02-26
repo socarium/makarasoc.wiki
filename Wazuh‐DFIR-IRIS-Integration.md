@@ -63,7 +63,7 @@ sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
 <integration>
   <name>custom-iris.py</name>
   <hook_url>https://<IRIS_IP_ADDRESS>/alerts/add</hook_url>
-  <level>5</level>
+  <level>7</level>
   <api_key><IRIS_API_KEY></api_key> <!-- Replace with your IRIS API key -->
   <alert_format>json</alert_format>
 </integration>
