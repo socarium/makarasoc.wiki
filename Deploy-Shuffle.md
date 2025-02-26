@@ -1,15 +1,15 @@
 ### 3. Deploy Shuffle
 
-* Please select `I Know What I'm Doing`.
+1. Please select `I Know What I'm Doing`.
 
 ![](https://github.com/socarium/images/blob/main/images/menu5.png)
 
-* The selection menu will be prompt.
+2. The selection menu will be prompt.
 
-* Select `Deploy Shuffle`
+3. Select `Deploy Shuffle`
 
 ![](https://github.com/socarium/images/blob/main/images/Dshuffle1.png)
 
-* Shuffle deployed successfully
+4. Shuffle deployed successfully
 
 ![](https://github.com/socarium/images/blob/main/images/Dshuffle2.png)
