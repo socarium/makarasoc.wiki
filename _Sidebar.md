@@ -17,6 +17,7 @@
 - [Configuration Guide](Configuration-Guide)
    - [Wazuh-DFIR IRIS Integration](Wazuh‐DFIR-IRIS-Integration)
    - [Wazuh-MISP Integration](Wazuh‐MISP-Integration)
+   - [Wazuh-Shuffle Integration](Wazuh-Shuffle-Integration)
    - [DFIR-IRIS Module Wazuh Indexer](DFIR-IRIS-Module-Wazuh-Indexer)
    - [DFIR-IRIS Module Velociraptor Quarantine](DFIR-IRIS-Module-Velociraptor-Quarantine)
    - [DFIR-IRIS Module Velociraptor Remove Quarantine](DFIR-IRIS-Module-Velociraptor-Remove-Quarantine)
