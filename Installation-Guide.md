@@ -3,7 +3,7 @@
 ---
 Version: 1.0
 
-Release Date: 17/02/2025
+Release Date: 12/03/2025
 
 ---
 
@@ -15,7 +15,7 @@ Release Date: 17/02/2025
 
 **RAM**: 16GB
 
-**Storage**: 100GB of free disk space
+**Storage**: 200GB of free disk space
 
 **Internet**: Required for Operating System updates
 
