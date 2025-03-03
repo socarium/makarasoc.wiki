@@ -12,7 +12,9 @@ password: `socarium`
 
 ![](https://github.com/socarium/images/blob/main/images/pvelo1.png)
 
-2. Velociraptor page.
+2. You can access Velociraptor page.
+
+![](https://github.com/socarium/images/blob/main/images/velo3.png)
 
 3. To add a client, you need to access Velociraptor container folder.
 
@@ -25,6 +27,9 @@ cd modules/velociraptor/velociraptor/clients/
 ```bash
 ls -la
 ```
+* Expected output
+
+![](https://github.com/socarium/images/blob/main/images/velo4.png)
 
 * It is free to select the method of transfer file to the client, you can use `scp` or `http server`.
 
