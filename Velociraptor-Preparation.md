@@ -39,8 +39,10 @@ python3 -m http.server <port>
 ```python
 python3 -m http.server 9999
 ```
-to terminate the http server `ctrl + c`.
+* to terminate the http server `ctrl + c`.
 
 6. Open the server URL `http://<your-velociraptor-ip>:<port-share>` in the client PC.
 
 * Example the URL `http://172.16.1.40:9999`.
+
+7. Download the repacked client app and install it. 
