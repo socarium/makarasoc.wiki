@@ -34,6 +34,8 @@ Password: `SecretPassword`
 
 6. Select Operating system that agent will deployed, and add IP address of wazuh server.
 
-* For better visibility of `Wazuh` you need to install `sysmon` into your Windows or Linux clients.
+* Recommendation to add `sysmon` into your Windows or Linux clients.
+
   * [Sysmon for Windows](https://learn.microsoft.com/id-id/sysinternals/downloads/sysmon)
+
   * [Sysmon fo Linux](https://github.com/microsoft/SysmonForLinux)
