@@ -77,3 +77,15 @@ You simply need to add the copied webhook URI in between the <hook_url>.
 11. Register MISP `api key` and `url`.
 
 ![](https://github.com/socarium/images/blob/main/images/socariumcase9.png)
+
+* The last stage of workflow automation, developer using discord to give the notification to the security operation center.
+
+* For the notification section, user could change it based on convenient or policy of the users.
+
+12. Open the `notification desc`.
+
+![](https://github.com/socarium/images/blob/main/images/socariumcase10.png) 
+
+* Register the `url` and `webhook url` same as the example below.
+
+![](https://github.com/socarium/images/blob/main/images/socariumcase11.png)
