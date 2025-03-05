@@ -6,17 +6,25 @@ Provided the brute-force workflow.
 
 ---
 
-1. Open Shuffle workflow and copy webhook url.
+1. First of all, we need to import the `json` file from the repository. If you couldn't find it, please downloaded from [here](https://github.com/socarium/makarasoc/blob/main/modules/shuffle/SocariumCase.json)
+
+![](https://github.com/socarium/images/blob/main/images/socariumcase4.png)
+
+2. Import the `SocariumCase.json` file.
+
+![](https://github.com/socarium/images/blob/main/images/socariumcase5.png)
+
+3. Open Shuffle workflow and copy webhook url.
 
 ![](https://github.com/socarium/images/blob/main/images/SocariumCase2-1.png)
 
-2. Open `wazuh_manager.conf` file.
+4. Open `wazuh_manager.conf` file.
 
 ```bash
 sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
 ```
 
-3. Copy this script into the `wazuh_manager.conf` file, and modified the script with the `webhook url`.
+5. Copy this script into the `wazuh_manager.conf` file, and modified the script with the `webhook url`.
 
 ```python
 <integration>
@@ -37,20 +45,35 @@ You simply need to add the copied webhook URI in between the <hook_url>.
 
 `alert_format:` response in json format rest API.
 
-4. Execute `main.sh` by typing this command.
+5. Execute `main.sh` by typing this command.
 
 ```bash
 ./main.sh
 ```
 ![](https://github.com/socarium/images/blob/main/images/menu1.png)
 
-5. Select `Tools Configurations`.
+6. Select `Tools Configurations`.
 
 ![](https://github.com/socarium/images/blob/main/images/menu4.png)
 
-6. Select `Integration Wazuh - Shuffle`.
+7. Select `Integration Wazuh - Shuffle`.
 
 ![](https://github.com/socarium/images/blob/main/images/SocariumCase3.png)
 
 * The process integration is depens on the hardware resources.
 
+8. Open the `create a case` to register our local DFIR-IRIS.
+
+![](https://github.com/socarium/images/blob/main/images/socariumcase6.png)
+
+9. Register DFIR-IRIS `api key` and `url`.
+
+![](https://github.com/socarium/images/blob/main/images/socariumcase7.png)
+
+10. Open `MISP intel` to register our local misp.
+
+![](https://github.com/socarium/images/blob/main/images/socariumcase8.png)
+
+11. Register MISP `api key` and `url`.
+
+![](https://github.com/socarium/images/blob/main/images/socariumcase9.png)
