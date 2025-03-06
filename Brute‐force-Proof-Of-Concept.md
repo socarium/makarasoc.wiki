@@ -63,13 +63,23 @@ Evidence alerts from Wazuh to DFIR IRIS.
 
 ![](https://github.com/socarium/images/blob/main/images/poc4.png)
 
-DFIR IRIS automatically create a case when specific wazuh rule id hit.
+DFIR IRIS automatically create a case when specific wazuh rule id got hit.
 
 ![](https://github.com/socarium/images/blob/main/images/poc5.png)
+
+The SOAR workflow proces.
+
+![](https://github.com/socarium/images/blob/main/images/SocariumCase1.png)
 
 Evidence the cases that automatically create based on automation shuffle.
 
 ![](https://github.com/socarium/images/blob/main/images/poc6.png)
+
+Evidence from discord as notification alert that match with the SOAR workflow.
+
+![](https://github.com/socarium/images/blob/main/images/poc7.png)
+
+As in `MISP intel` if the `IOC` not match with the `MISP Feeds`, the response is `null`.
 
 
 
