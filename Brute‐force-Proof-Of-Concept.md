@@ -81,6 +81,10 @@ Evidence from discord as notification alert that match with the SOAR workflow.
 
 As in `MISP intel` if the `IOC` not match with the `MISP Feeds`, the response is `null`.
 
+Here is a notification example if the `IOC` match with `MISP Feeds`.
+
+![](https://github.com/socarium/images/blob/main/images/poc8.png)
+
 
 
  
