@@ -64,6 +64,9 @@ Evidence alerts from Wazuh to DFIR IRIS.
 ![](https://github.com/socarium/images/blob/main/images/poc4.png)
 
 DFIR IRIS automatically create a case when specific wazuh rule id hit.
+
+![](https://github.com/socarium/images/blob/main/images/poc5.png)
+
 Evidence the cases that automatically create based on automation shuffle.
 
 ![](https://github.com/socarium/images/blob/main/images/poc6.png)
