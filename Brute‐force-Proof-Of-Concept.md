@@ -40,10 +40,35 @@ Run Hydra from the attacker endpoint to execute brute-force attacks against the 
 ```bash
 sudo hydra -l <username> -P <pass-list.txt> <victim_ip> ssh
 ```
+Here is an example command from the attacker to victim `(username: soc and IP: 192.168.1.12)`.
+
+```bash
+sudo hydra -l soc -P SecLists/Passwords/days.txt 192.168.1.12 ssh
+```
+
+![](https://github.com/socarium/images/blob/main/images/poc1.png)
+
+
+Here is the evidence that the victim is already has the Wazuh agent.
+
+![](https://github.com/socarium/images/blob/main/images/poc2.png)
 
 ### The Alerts
 
 You can visualize the alerts data in the Wazuh dashboard. To do this, go to the Threat Hunting module and event.
 
+![](https://github.com/socarium/images/blob/main/images/poc3.png)
 
+Evidence alerts from Wazuh to DFIR IRIS.
+
+![](https://github.com/socarium/images/blob/main/images/poc4.png)
+
+DFIR IRIS automatically create a case when specific wazuh rule id hit.
+Evidence the cases that automatically create based on automation shuffle.
+
+![](https://github.com/socarium/images/blob/main/images/poc6.png)
+
+
+
+ 
 
