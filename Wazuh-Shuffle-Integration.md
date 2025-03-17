@@ -18,6 +18,10 @@ Provided the brute-force workflow.
 
 ![](https://github.com/socarium/images/blob/main/images/SocariumCase2-1.png)
 
+* Socarium Team placed `condition alert` on the workflow, so only specific alert that match with the condition, will be allow to pass.
+
+* From this one, you should have the ability to create another workflow based on many scenarios and many `rule id`.
+
 4. Open `wazuh_manager.conf` file.
 
 ```bash
@@ -29,7 +33,7 @@ sudo nano wazuh-docker/single-node/config/wazuh_cluster/wazuh_manager.conf
 ```python
 <integration>
   <name>shuffle</name>
-  <hook_url>http://<YOUR_SHUFFLE_URL>/api/v1/hooks/<HOOK_ID></hook_url>
+  <hook_url>http://<YOUR_SHUFFLE_IP>:3001/api/v1/hooks/<HOOK_ID></hook_url>
   <level>5</level>
   <alert_format>json</alert_format>
 </integration>
@@ -39,7 +43,7 @@ You simply need to add the copied webhook URI in between the <hook_url>.
 
 `name:` is the name of the and integration.
 
-`hook_url:` the webhook url in order to request reception.
+`hook_url:` the webhook url in order to request reception. Your Shuffle URL depends on your deployment, for example, `http://<SHUFFLE_IP>:3001` for a Shuffle on-premise deployment and `https://shuffler.io` for Shuffle Cloud.
 
 `level:` captures only level 5 and above or you can use `<rule_id>` `</rule_id>` as integration script.
 
@@ -60,7 +64,7 @@ You simply need to add the copied webhook URI in between the <hook_url>.
 
 ![](https://github.com/socarium/images/blob/main/images/SocariumCase3.png)
 
-* The process integration is depens on the hardware resources.
+* The process integration is depend on the hardware resources.
 
 8. Open the `create a case` to register our local DFIR-IRIS.
 
@@ -89,3 +93,5 @@ You simply need to add the copied webhook URI in between the <hook_url>.
 * Register the `url` and `webhook url` same as the example below.
 
 ![](https://github.com/socarium/images/blob/main/images/socariumcase11.png)
+
+If you found the discord is not working, please add the Discord point, copy the all the values from old Discord points to new Discord points. connected into the merge point, remove the old Discord point, and test again the workflow.
